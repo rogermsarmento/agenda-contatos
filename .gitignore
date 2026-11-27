@@ -1,13 +1,19 @@
-# Java
+# Arquivos compilados
+bin/
+target/
 *.class
 
-# Eclipse
-bin/
-.metadata/
+# Configurações locais do Eclipse
 .settings/
 
-# macOS
+# Arquivos do sistema operacional
 .DS_Store
+Thumbs.db
 
-# Arquivos temporários
+# Logs
 *.log
+
+# Credenciais locais
+.env
+.env.*
+!.env.example
